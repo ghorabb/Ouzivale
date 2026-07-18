@@ -570,47 +570,20 @@ video {
 
 /* https://dev.to/afif/i-made-100-css-loaders-for-your-next-project-4eje */
 
-.loading {
-  width: 45px;
-  aspect-ratio: 0.75;
-  --c: no-repeat linear-gradient(#333 0 0);
-  background:
-    var(--c) 0% 50%,
-    var(--c) 50% 50%,
-    var(--c) 100% 50%;
-  background-size: 20% 50%;
-  animation: loading 1s infinite linear;
-}
-
-@keyframes loading {
-  20% {
-    background-position:
-      0% 0%,
-      50% 50%,
-      100% 50%;
+  .loading {
+    width: 45px;
+    height: 45px;
+    border: 4px solid #cbd5e1; /* Light gray track */
+    border-top-color: #31492b; /* Your dark green brand color */
+    border-radius: 50%;
+    animation: spinner 0.8s linear infinite;
   }
 
-  40% {
-    background-position:
-      0% 100%,
-      50% 0%,
-      100% 50%;
+  @keyframes spinner {
+    to {
+      transform: rotate(360deg);
+    }
   }
-
-  60% {
-    background-position:
-      0% 50%,
-      50% 100%,
-      100% 0%;
-  }
-
-  80% {
-    background-position:
-      0% 50%,
-      50% 50%,
-      100% 100%;
-  }
-}
 .hero { width:100%; overflow:hidden; background:#000; aspect-ratio:16/9; }
 .hero-img { width:100%; height:100%; object-fit:cover; object-position:center; display:block; }
 @media (max-width:600px) { .hero { aspect-ratio:2/1; } }

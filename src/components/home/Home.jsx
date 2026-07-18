@@ -39,18 +39,6 @@ export default function Home() {
       desktop:
         'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768482943/banner_2_citbf3_10fe9b.jpg',
     },
-    {
-      mobile:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768481092/banner_1_citbf3.webp',
-      desktop:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768482943/banner_2_citbf3_10fe9b.jpg',
-    },
-    {
-      mobile:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768481092/banner_1_citbf3.webp',
-      desktop:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768482943/banner_2_citbf3_10fe9b.jpg',
-    },
   ];
 
   const filteredProducts = useMemo(() => {
@@ -117,18 +105,17 @@ export default function Home() {
                       />
                       <img
                         src={img.mobile}
-                        alt="Hero"
+                        alt="Ouzie Hero"
                         className="hero-img"
                         fetchpriority={index === 0 ? 'high' : 'auto'}
                       />
                     </picture>
 
                     {/* button */}
-
-                    <div className="absolute inset-0 bg-black/40" />
+                    <div className="absolute inset-0 font-secondary" />
                     <button
                       onClick={scrollToProducts}
-                      className="absolute bottom-10 left-1/2 z-10 -translate-x-1/2 rounded-full bg-mainColor px-8 py-3 text-sm font-semibold text-Beige shadow-lg transition hover:scale-105 hover:bg-Beige hover:text-mainColor lg:bottom-24"
+                      className="absolute bottom-10 left-1/2 z-10 -translate-x-1/2 rounded-full bg-darkRed px-8 py-3 text-sm font-semibold text-Beige shadow-lg transition hover:scale-105 hover:bg-Beige hover:text-mainColor lg:bottom-24"
                     >
                       Shop Now
                     </button>
@@ -169,17 +156,17 @@ export default function Home() {
                   />
                   <img
                     src={img.mobile}
-                    alt="Hero"
+                    alt="Ouzie Hero"
                     className="hero-img"
                     fetchpriority="high"
                   />
                 </picture>
 
                 {/* button */}
-                <div className="absolute inset-0 bg-black/40" />
+                <div className="absolute inset-0" />
                 <button
                   onClick={scrollToProducts}
-                  className="absolute bottom-10 left-1/2 z-10 -translate-x-1/2 rounded-full bg-mainColor px-8 py-3 text-sm font-semibold text-Beige shadow-lg transition hover:scale-105 hover:bg-Beige hover:text-mainColor lg:bottom-24"
+                  className="font-secondary absolute bottom-10 left-1/2 z-10 -translate-x-1/2 rounded-full bg-darkRed px-8 py-3 text-sm font-semibold text-Beige shadow-lg transition hover:scale-105 hover:bg-Beige hover:text-mainColor lg:bottom-24"
                 >
                   Shop Now
                 </button>
@@ -205,7 +192,7 @@ export default function Home() {
             {/* SEARCH BAR */}
             <input
               type="text"
-              placeholder="Search mugs..."
+              placeholder="Search products..."
               value={keyword}
               onChange={(e) => setKeyword(e.target.value)}
               className="w-full rounded-xl border border-gray-300 px-4 py-2 text-base outline-none focus:border-mainColor sm:w-[220px]"

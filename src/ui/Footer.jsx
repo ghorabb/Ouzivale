@@ -27,7 +27,7 @@ export default function Footer() {
         <div className="flex flex-col md:w-1/4">
           <LogoIcon
             alt="Ouzivale Logo"
-            className="h-10 mb-4"
+            className="h-8 mb-4"
           />
           <p className="text-gray-800 font-secondary">
             At Ouzivale, we believe in the small joys, the kind that fit in your hands and stay in your heart.
@@ -87,9 +87,9 @@ export default function Footer() {
 
           <h3 className="mb-2 mt-6 font-semibold">Get in touch</h3>
           <p className="text-sm text-gray-700">
-            For any queries, contact us at{' '}
+            For any inquires, contact us at{' '}
             <a
-              href="mailto:info@ouzivale.com"
+              href="mailto:ouzivale.eg@gmail.com"
               className="text-mainColor underline"
             >
               ouzivale.eg@gmail.com
@@ -113,13 +113,18 @@ export default function Footer() {
               <FaTiktok className="h-6 w-6" />
             </a>
             <a
-              href="https://wa.me/201277647659"
+              href="https://wa.me/201037512345"
               target="_blank"
               rel="noopener noreferrer"
               className="text-mainColor hover:text-[#6b2933]"
             >
               <FaWhatsapp className="h-6 w-6" />
             </a>
+          </div>
+          {/* address */}
+          <div className="mt-2 text-sm text-gray-700">
+            <h3 className="font-semibold">Address</h3>
+            <p>Damanhour, Beheira, Egypt</p>
           </div>
         </div>
       </div>

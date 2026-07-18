@@ -3,51 +3,28 @@
 @tailwind utilities;
 
 @layer components {
+  /* Modern Spinning Ring */
   .loading {
     width: 45px;
-    aspect-ratio: 0.75;
-    --c: no-repeat linear-gradient(#7b2e3a 0 0);
-    background:
-      var(--c) 0% 50%,
-      var(--c) 50% 50%,
-      var(--c) 100% 50%;
-    background-size: 20% 50%;
-    animation: loading 1s infinite linear;
+    height: 45px;
+    border: 4px solid #cbd5e1; /* Light gray track */
+    border-top-color: #31492b; /* Your dark green brand color */
+    border-radius: 50%;
+    animation: spinner 0.8s linear infinite;
   }
 
-.swiper-pagination-mainColor .swiper-pagination-bullet {
-  @apply bg-mainColor opacity-50;
-}
+  /* Keep your existing swiper styles untouched */
+  .swiper-pagination-mainColor .swiper-pagination-bullet {
+    @apply bg-mainColor opacity-50;
+  }
 
-.swiper-pagination-mainColor .swiper-pagination-bullet-active {
-  @apply bg-mainColor opacity-100;
-}
+  .swiper-pagination-mainColor .swiper-pagination-bullet-active {
+    @apply bg-mainColor opacity-100;
+  }
 
-
-  @keyframes loading {
-    20% {
-      background-position:
-        0% 0%,
-        50% 50%,
-        100% 50%;
-    }
-    40% {
-      background-position:
-        0% 100%,
-        50% 0%,
-        100% 50%;
-    }
-    60% {
-      background-position:
-        0% 50%,
-        50% 100%,
-        100% 0%;
-    }
-    80% {
-      background-position:
-        0% 50%,
-        50% 50%,
-        100% 100%;
+  @keyframes spinner {
+    to {
+      transform: rotate(360deg);
     }
   }
 }

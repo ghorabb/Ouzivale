@@ -14,7 +14,8 @@ export default {
       colors: {
         lightBeige: "#F5F2EB", // Light Beige / Off-White background color
         Beige: "#E8E3D9", // optional: darker beige for navbar
-        mainColor: "#7B2E3A",
+        mainColor: "#1A2B16",
+        darkRed: "#31492B",
       },
     },
   },

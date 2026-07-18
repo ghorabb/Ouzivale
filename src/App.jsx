@@ -51,7 +51,7 @@ export default function App() {
               position: 'fixed',
               bottom: '20px',
               left: '20px',
-              background: '#7B2E3A',
+              background: '#31492B',
               color: '#F5F2EB',
               padding: '10px 16px',
               borderRadius: '16px',
