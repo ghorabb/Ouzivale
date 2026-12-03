@@ -35,9 +35,9 @@ export default function Home() {
   const heroImages = [
     {
       mobile:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768481092/banner_1_citbf3.webp',
+        'https://res.cloudinary.com/dixp7lf2a/image/upload/v1796315874/copy_of_whatsapp_image_2026-12-02_at_92252_pm.webp',
       desktop:
-        'https://res.cloudinary.com/dx9zy1zqr/image/upload/v1768482943/banner_2_citbf3_10fe9b.jpg',
+        'https://res.cloudinary.com/dixp7lf2a/image/upload/v1796317885/desktop1.jpg',
     },
   ];
 
