@@ -92,26 +92,30 @@ export default function OrderForm() {
       'Luxor',
       'Aswan',
       'Red Sea',
-      'Matruh',
       'North Coast',
     ];
-    const zone6_frontier = ['North Sinai', 'South Sinai', 'New Valley'];
+    const zone6_frontier = [
+      'North Sinai',
+      'South Sinai',
+      'New Valley',
+      'Matruh',
+    ];
 
     // --- PRICING LOGIC (Base Charge) ---
     if (selectedGovernorate === 'Beheira' && city === 'Damanhour') {
       fee = 50; // Special case for Damanhour in Beheira
     } else if (zone1.includes(selectedGovernorate)) {
-      fee = 75; // Zone 1
+      fee = 105; // Zone 1
     } else if (zone2.includes(selectedGovernorate)) {
-      fee = 85; // Zone 2
+      fee = 105; // Zone 2
     } else if (zone3_delta.includes(selectedGovernorate)) {
-      fee = 100; // Zone 3
+      fee = 110; // Zone 3
     } else if (zone4_canal.includes(selectedGovernorate)) {
       fee = 110; // Zone 4
     } else if (zone5_upper_red_matruh.includes(selectedGovernorate)) {
-      fee = 115; // Zone 5
+      fee = 130; // Zone 5
     } else if (zone6_frontier.includes(selectedGovernorate)) {
-      fee = 120; // Zone 6
+      fee = 140; // Zone 6
     } else {
       fee = 100; // Default fallback if unknown
     }
